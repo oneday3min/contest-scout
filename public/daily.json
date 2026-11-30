@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-11-29T02:46:14.325Z",
- "date": "2026-11-29",
+ "updated_at": "2026-11-30T03:06:45.549Z",
+ "date": "2026-11-30",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-11",
-  "tavily": 237,
+  "tavily": 245,
   "ai_tokens": 264559,
   "analyses": 52,
-  "runs": 29
+  "runs": 30
  },
  "items": [
   {
@@ -3388,14 +3388,6 @@
   }
  ],
  "seen": {
-  "https://themade.net/t_movie/1534": "2026-10-15",
-  "https://www.artconnect.com/opportunity/qjMlWHSOb7V-yA-1nyjAU": "2026-10-15",
-  "https://ai-arts.org/competitions/next-art-ai-2026": "2026-10-15",
-  "https://contestai.net/competitions/r31": "2026-10-15",
-  "https://www.contestindex.co.kr/index/61382": "2026-10-15",
-  "https://www.all-con.co.kr/view/contest/543262": "2026-10-15",
-  "https://www.contestindex.co.kr/index/61358": "2026-10-15",
-  "https://hackathon.odoo.com/event/odoo-hackathon-2026-33/register": "2026-10-15",
   "https://schubki.com/hackathons/national-ai-hackathon-2026": "2026-10-16",
   "https://www.for9a.com/en/opportunity/international-next-art-ai-competition-art-artificial-intelligence-with-prizes-worth-krw": "2026-10-16",
   "https://blog.naver.com/ppspr/224440256164?fromRss=true&trackingCode=rss": "2026-10-16",
@@ -3601,6 +3593,7 @@
   "https://www.all-con.co.kr/view/contest/544999": "2026-11-27",
   "https://campung.com/posts/24695/2026-%EA%B4%91%EC%96%91%EC%8B%9C-%EB%A7%A4%EB%8F%8C%EC%9D%B4-ai-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84": "2026-11-27",
   "https://linkareer.com/activity/366665": "2026-11-28",
-  "https://www.threads.com/@varen_festa/post/DgOrHuzk3fL/ai%EB%A1%9C-%EC%98%81%EC%83%81%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4-%EB%B3%B4%EA%B3%A0-%EC%8B%B6%EC%97%88%EB%8B%A4%EB%A9%B4-%EC%9D%B4%EB%B2%88%EC%97%94-%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EA%B0%95%EC%9B%90%EC%9D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%B4-%EB%B3%BC%EA%B9%8C%EC%9A%94-2026-%EC%B6%98%EC%B2%9Cmbc-ai%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84%EC%9D%80-ai-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91%EC%97%90-": "2026-11-29"
+  "https://www.threads.com/@varen_festa/post/DgOrHuzk3fL/ai%EB%A1%9C-%EC%98%81%EC%83%81%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4-%EB%B3%B4%EA%B3%A0-%EC%8B%B6%EC%97%88%EB%8B%A4%EB%A9%B4-%EC%9D%B4%EB%B2%88%EC%97%94-%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EA%B0%95%EC%9B%90%EC%9D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%B4-%EB%B3%BC%EA%B9%8C%EC%9A%94-2026-%EC%B6%98%EC%B2%9Cmbc-ai%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84%EC%9D%80-ai-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91%EC%97%90-": "2026-11-29",
+  "http://www.wevity.com/?c=find&s=_university&gbn=viewok&gp=546&ix=109142": "2026-11-30"
  }
 }
