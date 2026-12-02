@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-01T10:21:34.886Z",
- "date": "2026-12-01",
+ "updated_at": "2026-12-02T17:13:20.167Z",
+ "date": "2026-12-03",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 7,
+  "tavily": 14,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 1
+  "runs": 2
  },
  "items": [
   {
@@ -3268,14 +3268,6 @@
   }
  ],
  "seen": {
-  "https://www.artworkarchive.com/blog/guide-the-best-artist-opportunities-in-september-october-2026": "2026-10-17",
-  "https://www.yna.co.kr/amp/view/AKR20261016078700007": "2026-10-17",
-  "https://internshala.com/competitions/meta-global-ai-developer-hackathon-2026": "2026-10-17",
-  "https://www.eduplusnews.com/news/articleView.html?idxno=20250": "2026-10-17",
-  "https://www.swu.ac.kr/swu/745/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGc3d1JTJGNTglMkYxMzg1OTElMkZhcnRjbFZpZXcuZG8lM0Y%3D": "2026-10-17",
-  "https://airsecure.co.kr/contents/community_kasc_view.php?no=88&cp=1&searchSelect=title&sort=no&rowsort=10": "2026-10-17",
-  "https://filmfreeway.com/leedsfilmfest": "2026-10-17",
-  "https://jiffindia.org/entryform.html": "2026-10-17",
   "https://linkareer.com/activity/353386": "2026-10-18",
   "https://kartjournal.com/post/UdnY6PO6": "2026-10-18",
   "https://hackathonhub.eu/events/open-agent-hackathon-2026-2026": "2026-10-18",
@@ -3467,6 +3459,7 @@
   "https://linkareer.com/activity/366665": "2026-11-28",
   "https://www.threads.com/@varen_festa/post/DgOrHuzk3fL/ai%EB%A1%9C-%EC%98%81%EC%83%81%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4-%EB%B3%B4%EA%B3%A0-%EC%8B%B6%EC%97%88%EB%8B%A4%EB%A9%B4-%EC%9D%B4%EB%B2%88%EC%97%94-%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EA%B0%95%EC%9B%90%EC%9D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%B4-%EB%B3%BC%EA%B9%8C%EC%9A%94-2026-%EC%B6%98%EC%B2%9Cmbc-ai%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84%EC%9D%80-ai-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91%EC%97%90-": "2026-11-29",
   "http://www.wevity.com/?c=find&s=_university&gbn=viewok&gp=546&ix=109142": "2026-11-30",
-  "https://www.designdb.com/index.html?menuno=700&bbsno=69867&boardno=573&ztag=rO0ABXQAPjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTczIiBza2luPSJiYnNfZXhoaWJpdGlvbl8yMDE5Ij48L2NhbGw%2B&siteno=15&act=view": "2026-12-01"
+  "https://www.designdb.com/index.html?menuno=700&bbsno=69867&boardno=573&ztag=rO0ABXQAPjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTczIiBza2luPSJiYnNfZXhoaWJpdGlvbl8yMDE5Ij48L2NhbGw%2B&siteno=15&act=view": "2026-12-01",
+  "https://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=20&gbn=view&gp=3&ix=109142": "2026-12-03"
  }
 }
