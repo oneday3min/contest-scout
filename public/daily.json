@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-02T17:13:20.167Z",
- "date": "2026-12-03",
+ "updated_at": "2026-12-03T21:18:42.612Z",
+ "date": "2026-12-04",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 14,
+  "tavily": 22,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 2
+  "runs": 3
  },
  "items": [
   {
@@ -3268,14 +3268,6 @@
   }
  ],
  "seen": {
-  "https://linkareer.com/activity/353386": "2026-10-18",
-  "https://kartjournal.com/post/UdnY6PO6": "2026-10-18",
-  "https://hackathonhub.eu/events/open-agent-hackathon-2026-2026": "2026-10-18",
-  "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=225937&indRow=8&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=": "2026-10-18",
-  "https://linkareer.com/activity/356767": "2026-10-18",
-  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202609280004": "2026-10-18",
-  "https://thinkyou.co.kr/contest/66745": "2026-10-18",
-  "https://www.all-con.co.kr/view/contest/543177": "2026-10-18",
   "https://hackindia.org/2026/ai-agents-hackathon-agentverse-2026-supported-by-openai": "2026-10-19",
   "https://www.all-con.co.kr/view/contest/541842?device=mobile": "2026-10-19",
   "https://kcmf.or.kr/KCMF/contents/KCMF051009.do?schM=view&id=20260923155704806139&schBcid=chungbukTTTfree": "2026-10-19",
@@ -3460,6 +3452,7 @@
   "https://www.threads.com/@varen_festa/post/DgOrHuzk3fL/ai%EB%A1%9C-%EC%98%81%EC%83%81%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4-%EB%B3%B4%EA%B3%A0-%EC%8B%B6%EC%97%88%EB%8B%A4%EB%A9%B4-%EC%9D%B4%EB%B2%88%EC%97%94-%EB%82%B4%EA%B0%80-%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94-%EA%B0%95%EC%9B%90%EC%9D%98-%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%B4-%EB%B3%BC%EA%B9%8C%EC%9A%94-2026-%EC%B6%98%EC%B2%9Cmbc-ai%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84%EC%9D%80-ai-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91%EC%97%90-": "2026-11-29",
   "http://www.wevity.com/?c=find&s=_university&gbn=viewok&gp=546&ix=109142": "2026-11-30",
   "https://www.designdb.com/index.html?menuno=700&bbsno=69867&boardno=573&ztag=rO0ABXQAPjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTczIiBza2luPSJiYnNfZXhoaWJpdGlvbl8yMDE5Ij48L2NhbGw%2B&siteno=15&act=view": "2026-12-01",
-  "https://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=20&gbn=view&gp=3&ix=109142": "2026-12-03"
+  "https://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=20&gbn=view&gp=3&ix=109142": "2026-12-03",
+  "https://www.newskorea.ne.kr/news/articleView.html?idxno=21929": "2026-12-04"
  }
 }
