@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-03T21:18:42.612Z",
+ "updated_at": "2026-12-04T10:54:24.379Z",
  "date": "2026-12-04",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 22,
+  "tavily": 30,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 3
+  "runs": 4
  },
  "items": [
   {
@@ -3268,14 +3268,6 @@
   }
  ],
  "seen": {
-  "https://hackindia.org/2026/ai-agents-hackathon-agentverse-2026-supported-by-openai": "2026-10-19",
-  "https://www.all-con.co.kr/view/contest/541842?device=mobile": "2026-10-19",
-  "https://kcmf.or.kr/KCMF/contents/KCMF051009.do?schM=view&id=20260923155704806139&schBcid=chungbukTTTfree": "2026-10-19",
-  "https://www.all-con.co.kr/view/contest/543081": "2026-10-19",
-  "https://www.joongang.co.kr/article/25467474": "2026-10-19",
-  "http://blog.naver.com/yangju619/224418675312": "2026-10-19",
-  "https://www.allforyoung.com/posts/87969": "2026-10-19",
-  "https://blog.naver.com/PostView.naver?blogId=thinku1125&logNo=224433197498&redirect=Dlog": "2026-10-19",
   "https://thinkyou.co.kr/contest/66076": "2026-10-20",
   "https://gcontest.co.kr/front/m/comp/view/37031": "2026-10-20",
   "https://www.sciencecenter.go.kr/event/2026/ai-shortform-contest": "2026-10-20",
@@ -3453,6 +3445,7 @@
   "http://www.wevity.com/?c=find&s=_university&gbn=viewok&gp=546&ix=109142": "2026-11-30",
   "https://www.designdb.com/index.html?menuno=700&bbsno=69867&boardno=573&ztag=rO0ABXQAPjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTczIiBza2luPSJiYnNfZXhoaWJpdGlvbl8yMDE5Ij48L2NhbGw%2B&siteno=15&act=view": "2026-12-01",
   "https://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=20&gbn=view&gp=3&ix=109142": "2026-12-03",
-  "https://www.newskorea.ne.kr/news/articleView.html?idxno=21929": "2026-12-04"
+  "https://www.newskorea.ne.kr/news/articleView.html?idxno=21929": "2026-12-04",
+  "http://www.wevity.com/index.php?c=find&s=_university&gub=1&cidx=1&gbn=viewok&gp=1&ix=110855": "2026-12-04"
  }
 }
