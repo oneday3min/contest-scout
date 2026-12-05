@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-04T10:54:24.379Z",
- "date": "2026-12-04",
+ "updated_at": "2026-12-05T03:17:59.679Z",
+ "date": "2026-12-05",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 30,
+  "tavily": 38,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 4
+  "runs": 5
  },
  "items": [
   {
@@ -231,124 +231,6 @@
      "completion_tokens": 302,
      "prompt_tokens": 770,
      "total_tokens": 1072,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    }
-   ]
-  },
-  {
-   "id": "daily-2026-10-26-2",
-   "found_at": "2026-10-26",
-   "query": "AI hackathon online 2026 prize deadline",
-   "title": "Kiroween 2026: Apply by 4 Dec",
-   "mode": "live",
-   "source": "https://www.startupgrantsindia.com/competitions/kiroween-2026",
-   "via": "tavily-extract",
-   "contest": {
-    "name": "Kiroween 2026",
-    "organizer": "Kiro",
-    "url": "https://kiroween.devpost.com/",
-    "deadline": {
-     "iso": "2026-12-04T23:59:59+00:00",
-     "as_written": "4 Dec 2026",
-     "evidence": "Registration Deadline\n4 Dec 2026"
-    },
-    "eligibility": {
-     "summary": "Online hackathon open to anyone; no geographic restriction stated; Indian participants can enter.",
-     "individuals_ok": true,
-     "online": true,
-     "countries": null,
-     "age": null,
-     "evidence": "The event is online with no geographic restriction stated in the listing, so Indian participants can enter."
-    },
-    "prizes": {
-     "summary": "$100,000 prize pool; distribution not detailed.",
-     "cash": true,
-     "top_amount": "$100,000",
-     "winner_count": null,
-     "evidence": "Prize Pool\n$100,000 prize pool"
-    },
-    "deliverables": [
-     {
-      "item": "Working project",
-      "evidence": "open-ended, beginner-friendly build challenge"
-     },
-     {
-      "item": "Project submission",
-      "evidence": "submissions are made through the Devpost platform"
-     }
-    ],
-    "judging": [
-     "Judging criteria and the detailed rules are published on the official Devpost page rather than in this listing."
-    ],
-    "required_tech": [
-     "Machine Learning/AI"
-    ],
-    "language": "English",
-    "red_flags": [
-     "Team size limits not specified",
-     "Prize distribution not detailed"
-    ]
-   },
-   "score": {
-    "scores": {
-     "win_odds": 1,
-     "deadline": 5,
-     "resources": 4,
-     "cash": 5
-    },
-    "total": 15,
-    "verdict": "go",
-    "scored_by": "rules",
-    "why": [
-     "Fixed scores: win_odds=1, deadline=5, resources=4, cash=5, total=15, verdict='go' (rules)",
-     "Eligibility allows Indian participants, online, individuals ok (rules)",
-     "Deliverables require only a working project submitted via Devpost (rules)"
-    ],
-    "blockers": [
-     "Deadline is 2026-12-04 (4 Dec 2026) but today is 2026-10-26; only ~40 days remain",
-     "Resources score 4 suggests limited capacity; team has only 10 hours and one human",
-     "No hardware or travel allowed; must build entirely remotely with AI tools"
-    ],
-    "plan": [
-     {
-      "date": "2026-10-27",
-      "task": "Confirm registration on Devpost and complete identity verification",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-10-28",
-      "task": "Finalize project concept using AI image and short video assets",
-      "owner": "team"
-     },
-     {
-      "date": "2026-10-29",
-      "task": "Develop and test a working prototype (ML/AI component) within 10 hours",
-      "owner": "team"
-     },
-     {
-      "date": "2026-10-30",
-      "task": "Prepare and submit project on Devpost before deadline",
-      "owner": "human-only"
-     }
-    ]
-   },
-   "usage": [
-    {
-     "step": "extract",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 412,
-     "prompt_tokens": 5675,
-     "total_tokens": 6087,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    },
-    {
-     "step": "explain",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 359,
-     "prompt_tokens": 707,
-     "total_tokens": 1066,
      "completion_tokens_details": null,
      "prompt_tokens_details": null
     }
@@ -3268,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://thinkyou.co.kr/contest/66076": "2026-10-20",
-  "https://gcontest.co.kr/front/m/comp/view/37031": "2026-10-20",
-  "https://www.sciencecenter.go.kr/event/2026/ai-shortform-contest": "2026-10-20",
-  "https://gcontest.co.kr/front/m/comp/view/37042": "2026-10-20",
-  "https://hackindia.org/2026/agentverse-26-supported-by-openai": "2026-10-20",
-  "https://www.youngmasters.teravarna.com/open-art-contest-for-students": "2026-10-20",
-  "https://www.threads.com/@yoonjang.2/post/DepWuccgciT/yj2%EB%8B%98yoonjang2%EC%9D%98-%EA%B2%8C%EC%8B%9C%EB%AC%BC": "2026-10-20",
-  "https://filmfreeway.com/AIMF": "2026-10-20",
   "https://lifenlearning.chosun.com/pan/site/data/html_dir/2026/10/06/2026100602055.html": "2026-10-21",
   "https://blog.naver.com/diledile/224429085185": "2026-10-21",
   "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=3&rcrtSn=228182&indRow=182&menuNo=200104&yearmonth=&weekju=&selectType=&sWord=": "2026-10-21",
@@ -3446,6 +3320,7 @@
   "https://www.designdb.com/index.html?menuno=700&bbsno=69867&boardno=573&ztag=rO0ABXQAPjxjYWxsIHR5cGU9ImJvYXJkIiBubz0iNTczIiBza2luPSJiYnNfZXhoaWJpdGlvbl8yMDE5Ij48L2NhbGw%2B&siteno=15&act=view": "2026-12-01",
   "https://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=20&gbn=view&gp=3&ix=109142": "2026-12-03",
   "https://www.newskorea.ne.kr/news/articleView.html?idxno=21929": "2026-12-04",
-  "http://www.wevity.com/index.php?c=find&s=_university&gub=1&cidx=1&gbn=viewok&gp=1&ix=110855": "2026-12-04"
+  "http://www.wevity.com/index.php?c=find&s=_university&gub=1&cidx=1&gbn=viewok&gp=1&ix=110855": "2026-12-04",
+  "https://22opportunities.com/digital-art-open-calls-december-2026": "2026-12-05"
  }
 }
