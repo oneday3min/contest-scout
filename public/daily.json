@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-07T02:58:58.835Z",
- "date": "2026-12-07",
+ "updated_at": "2026-12-08T07:24:00.371Z",
+ "date": "2026-12-08",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 54,
+  "tavily": 62,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 7
+  "runs": 8
  },
  "items": [
   {
@@ -3150,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://gongmonara.com/contests/251": "2026-10-23",
-  "https://www.startupgrantsindia.com/competitions/flow-state-global-ai-hackathon": "2026-10-23",
-  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202610120053": "2026-10-23",
-  "https://www.horsephoto.co.kr": "2026-10-23",
-  "https://linkareer.com/activity/350683": "2026-10-23",
-  "https://www.1billionsummit.com/ai-award-2027": "2026-10-23",
-  "https://ai.ieee-ies.org": "2026-10-23",
-  "https://builder.aws.com/content/3JjizKCGyDjqLHiUnaEXmSdi3aE/aws-hackathon-2026-zero-to-shipped-win-dollar5k-credits": "2026-10-23",
   "https://gongmonara.com/contests/275": "2026-10-24",
   "https://www.co-worker.co.kr/application/resources/upload/contest_file/1792644518990931.pdf": "2026-10-24",
   "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202610130076": "2026-10-24",
@@ -3307,6 +3299,7 @@
   "http://www.wevity.com/index.php?c=find&s=_university&gub=1&cidx=1&gbn=viewok&gp=1&ix=110855": "2026-12-04",
   "https://22opportunities.com/digital-art-open-calls-december-2026": "2026-12-05",
   "https://yoill.com/contest-2026-smartcity-ai-idea-technology": "2026-12-06",
-  "https://www.allforyoung.com/posts/91008": "2026-12-07"
+  "https://www.allforyoung.com/posts/91008": "2026-12-07",
+  "https://www.contestkorea.com/sub/view.php?Txt_gbn=1&Txt_bcode=031210001&str_no=202611110005": "2026-12-08"
  }
 }
