@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-09T06:22:50.689Z",
- "date": "2026-12-09",
+ "updated_at": "2026-12-10T10:08:13.083Z",
+ "date": "2026-12-10",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 70,
+  "tavily": 78,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 9
+  "runs": 10
  },
  "items": [
   {
@@ -3150,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://filmmakers.festhome.com/festival/napoli-ai-film-festival": "2026-10-25",
-  "https://brainlab.bd/banai": "2026-10-25",
-  "https://www.all-con.co.kr/hit/contest/4554": "2026-10-25",
-  "https://www.onlyforartists.com/event-details/free-entry-hoban-foundation-ai-art-award-next-art-ai-2026": "2026-10-25",
-  "https://www.sejong.go.kr/shrUrl/is0Y78m4ah.do": "2026-10-25",
-  "https://lablab.ai/ai-hackathons/amd-developer-hackathon-act-iii": "2026-10-25",
-  "https://academicquests.com/veritas-hackathon": "2026-10-25",
-  "https://curatone.art/blog/free-art-competitions": "2026-10-25",
   "https://www.yna.co.kr/view/RPR20261013005400353": "2026-10-26",
   "https://www.startupgrantsindia.com/competitions/kiroween-2026": "2026-10-26",
   "https://aimatters.co.kr/news-report/54999": "2026-10-26",
@@ -3293,6 +3285,7 @@
   "https://yoill.com/contest-2026-smartcity-ai-idea-technology": "2026-12-06",
   "https://www.allforyoung.com/posts/91008": "2026-12-07",
   "https://www.contestkorea.com/sub/view.php?Txt_gbn=1&Txt_bcode=031210001&str_no=202611110005": "2026-12-08",
-  "https://www.mt.co.kr/economy/2026/12/07/2026120709400229859": "2026-12-09"
+  "https://www.mt.co.kr/economy/2026/12/07/2026120709400229859": "2026-12-09",
+  "https://lightone.kr/chuncheon-mbc-ai-video-contest-2026": "2026-12-10"
  }
 }
