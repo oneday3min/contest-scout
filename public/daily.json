@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-10T10:08:13.083Z",
- "date": "2026-12-10",
+ "updated_at": "2026-12-11T11:22:00.661Z",
+ "date": "2026-12-11",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 78,
+  "tavily": 86,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 10
+  "runs": 11
  },
  "items": [
   {
@@ -3150,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://www.yna.co.kr/view/RPR20261013005400353": "2026-10-26",
-  "https://www.startupgrantsindia.com/competitions/kiroween-2026": "2026-10-26",
-  "https://aimatters.co.kr/news-report/54999": "2026-10-26",
-  "https://www.bufs.ac.kr/bbs/board.php?bo_table=notice_uni&wr_id=2670": "2026-10-26",
-  "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=130027": "2026-10-26",
-  "https://www.threads.com/@reedo.dev/post/DeGUW5ZGt9c/%EC%83%81%EA%B8%88%EC%9D%80-5%EC%B2%9C%EB%A7%8C-%EC%9B%90%EC%9D%B8%EB%8D%B0%EC%B0%B8%EA%B0%80%EC%9E%90%EB%93%A4%EC%9D%B4-%EC%93%B0%EB%8A%94-%EB%8F%88%EC%9D%80-10%EC%96%B5-%EC%9B%90%EC%9D%B4%EB%9D%BC%EB%A9%B4ai-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84%EB%88%84%EA%B0%80-%EC%A7%84%EC%A7%9C-%EC%88%98%ED%98%9C%EC%9E%90%EC%9D%BC%EA%B9%8C%EC%9A%94%EC%9A%94%EC%A6%98-%EC%98%81%EC%83%81%EC%9D%84-%EB%A7%8C%EB%93%A4%EB%A9%B4%EC%84%9C-%EA%B3%B5%EB%AA%A8%EC%A0%84%EC%97%90%EB%8F%84-%EC%B0%B8%EC%97%AC%ED%95%B4-%EB%B3%B4%EB%A0%A4%EB%8B%A4%EA%B0%80-%EB%AC%B8": "2026-10-26",
-  "https://www.kaggle.com/competitions": "2026-10-26",
-  "https://www.culture.go.kr/digicon": "2026-10-26",
   "https://www.opencallartist.com/o/86820057-59f7-4f59-bcc7-49b48be4fac3/ai-art-award-next-art-ai-2026-ai-art-competition": "2026-10-27",
   "https://onoffmix.com/event/348997": "2026-10-27",
   "https://linkareer.com/activity/352795": "2026-10-27",
@@ -3286,6 +3278,7 @@
   "https://www.allforyoung.com/posts/91008": "2026-12-07",
   "https://www.contestkorea.com/sub/view.php?Txt_gbn=1&Txt_bcode=031210001&str_no=202611110005": "2026-12-08",
   "https://www.mt.co.kr/economy/2026/12/07/2026120709400229859": "2026-12-09",
-  "https://lightone.kr/chuncheon-mbc-ai-video-contest-2026": "2026-12-10"
+  "https://lightone.kr/chuncheon-mbc-ai-video-contest-2026": "2026-12-10",
+  "https://aifilmcontests.com/topics/ai-film-contests-closing-november-2026": "2026-12-11"
  }
 }
