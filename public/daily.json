@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T11:22:00.661Z",
- "date": "2026-12-11",
+ "updated_at": "2026-12-12T11:41:13.960Z",
+ "date": "2026-12-12",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 86,
+  "tavily": 94,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 11
+  "runs": 12
  },
  "items": [
   {
@@ -3150,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://www.opencallartist.com/o/86820057-59f7-4f59-bcc7-49b48be4fac3/ai-art-award-next-art-ai-2026-ai-art-competition": "2026-10-27",
-  "https://onoffmix.com/event/348997": "2026-10-27",
-  "https://linkareer.com/activity/352795": "2026-10-27",
-  "https://citcoding.com/competitions/korean-contests-guide.html": "2026-10-27",
-  "https://www.hallym.ac.kr/bbs/hlsw/335/391019/artclView.do": "2026-10-27",
-  "https://internshala.com/competitions/paypal-ai-hackathon-2026": "2026-10-27",
-  "https://www.artworkarchive.com/call-for-entry/hoban-ai-art-award-next-art-ai-2026": "2026-10-27",
-  "https://www.transartists.org/en/call-artists": "2026-10-27",
   "https://www.epeople.go.kr/idea/ex/1AE-2610-0000546/detail.npaid": "2026-10-28",
   "https://www.startupgrantsindia.com/competitions/meta-global-ai-developer-hackathon": "2026-10-28",
   "https://linkareer.com/activity/359799": "2026-10-28",
@@ -3279,6 +3271,7 @@
   "https://www.contestkorea.com/sub/view.php?Txt_gbn=1&Txt_bcode=031210001&str_no=202611110005": "2026-12-08",
   "https://www.mt.co.kr/economy/2026/12/07/2026120709400229859": "2026-12-09",
   "https://lightone.kr/chuncheon-mbc-ai-video-contest-2026": "2026-12-10",
-  "https://aifilmcontests.com/topics/ai-film-contests-closing-november-2026": "2026-12-11"
+  "https://aifilmcontests.com/topics/ai-film-contests-closing-november-2026": "2026-12-11",
+  "https://www.wevity.com/index.php?c=find&s=1&gub=4&cidx=41&gbn=view&gp=9&ix=110855": "2026-12-12"
  }
 }
