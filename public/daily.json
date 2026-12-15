@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-14T09:49:29.291Z",
- "date": "2026-12-14",
+ "updated_at": "2026-12-15T15:54:14.243Z",
+ "date": "2026-12-16",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 110,
+  "tavily": 118,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 14
+  "runs": 15
  },
  "items": [
   {
@@ -3150,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://blog.naver.com/thinku1125/224433197498": "2026-10-30",
-  "https://www.thedreamkorea.com/contests/26de0a31-e81d-4072-ae03-1018ed7248ff": "2026-10-30",
-  "https://filmfreeway.com/humanvsai": "2026-10-30",
-  "https://ai.lehigh.edu/lee-family-ai-prize-competition": "2026-10-30",
-  "https://chmbc.co.kr/board/cn5vT4b5XTN3UmfP2vYB/single/uptCseab2R": "2026-10-30",
-  "https://aiforgood.itu.int/event/ai-for-good-film-festival-2026-screening": "2026-10-30",
-  "https://www.shortshorts.org/2026autumn/en": "2026-10-30",
-  "https://www.momscareer.co.kr/news/articleView.html?idxno=6484": "2026-10-30",
   "https://campung.com/posts/24834/2026-%EC%A0%9C4%ED%9A%8C-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%95%88%EC%A0%84-ai-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84": "2026-10-31",
   "https://m.blog.naver.com/bitgrina/224203186517": "2026-10-31",
   "https://aifilmcontests.com/contests/unreal-ai-film-festival-2026": "2026-10-31",
@@ -3258,6 +3250,7 @@
   "https://aifilmcontests.com/topics/ai-film-contests-closing-november-2026": "2026-12-11",
   "https://www.wevity.com/index.php?c=find&s=1&gub=4&cidx=41&gbn=view&gp=9&ix=110855": "2026-12-12",
   "https://aifilmcontests.com/topics/ai-short-film-competitions-2026": "2026-12-13",
-  "https://www.wevity.com/index_university.php?c=find&s=_university&gbn=view&gp=2&ix=110855": "2026-12-14"
+  "https://www.wevity.com/index_university.php?c=find&s=_university&gbn=view&gp=2&ix=110855": "2026-12-14",
+  "https://lightone.kr/regional-sme-shortform-video-contest-2026": "2026-12-16"
  }
 }
