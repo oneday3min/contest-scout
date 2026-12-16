@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-15T15:54:14.243Z",
+ "updated_at": "2026-12-16T09:41:31.288Z",
  "date": "2026-12-16",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 118,
+  "tavily": 126,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 15
+  "runs": 16
  },
  "items": [
   {
@@ -3150,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://campung.com/posts/24834/2026-%EC%A0%9C4%ED%9A%8C-%EC%B2%AD%EC%86%8C%EB%85%84-%EC%95%88%EC%A0%84-ai-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84": "2026-10-31",
-  "https://m.blog.naver.com/bitgrina/224203186517": "2026-10-31",
-  "https://aifilmcontests.com/contests/unreal-ai-film-festival-2026": "2026-10-31",
-  "https://jwu.ac.kr/boards/notice/765": "2026-10-31",
-  "https://groundtruth.day/hackathons/index.html": "2026-10-31",
-  "https://jams.shippedby.app/events/vultr-agent-rush-hackathon": "2026-10-31",
-  "https://crowlly.xyz/awards/highlighttv-ai-grand": "2026-10-31",
-  "https://www.alvaar.in/2026/10/5-hackathons-oct-nov-2026.html": "2026-10-31",
   "https://aifilmcontests.com/categories/short-film": "2026-11-01",
   "https://thegenaimagazine.com/paypal-ai-hackathon-2026-ideas-deadline-prizes": "2026-11-01",
   "https://www.aktupyq.com/blog/paypal-ai-hackathon-2026": "2026-11-01",
@@ -3251,6 +3243,7 @@
   "https://www.wevity.com/index.php?c=find&s=1&gub=4&cidx=41&gbn=view&gp=9&ix=110855": "2026-12-12",
   "https://aifilmcontests.com/topics/ai-short-film-competitions-2026": "2026-12-13",
   "https://www.wevity.com/index_university.php?c=find&s=_university&gbn=view&gp=2&ix=110855": "2026-12-14",
-  "https://lightone.kr/regional-sme-shortform-video-contest-2026": "2026-12-16"
+  "https://lightone.kr/regional-sme-shortform-video-contest-2026": "2026-12-16",
+  "https://yoill.com/chungcheong-sw-centered-universities-ai-ideas-2026": "2026-12-16"
  }
 }
