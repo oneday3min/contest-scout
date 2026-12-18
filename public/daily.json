@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-17T02:01:21.208Z",
- "date": "2026-12-17",
+ "updated_at": "2026-12-18T01:11:38.867Z",
+ "date": "2026-12-18",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 134,
+  "tavily": 142,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 17
+  "runs": 18
  },
  "items": [
   {
@@ -3150,14 +3150,6 @@
   }
  ],
  "seen": {
-  "https://thinkyou.co.kr/contest/67557": "2026-11-02",
-  "https://kcdf.or.kr/brd/board/338/L/menu/285?brdType=R&bbIdx=9237": "2026-11-02",
-  "https://www.yna.co.kr/view/AKR20261019126800056": "2026-11-02",
-  "https://blog.naver.com/uiseong-good/224443508055?fromRss=true&trackingCode=rss": "2026-11-02",
-  "https://myairforcelife.com/art-photo-contest": "2026-11-02",
-  "https://www.teravarna.com": "2026-11-02",
-  "https://www.sa.gov/Directory/Initiatives/MLK/Scholarships-and-Contests/Art-Contest": "2026-11-02",
-  "https://akool.com/blog-posts/ai-film-festivals-2026": "2026-11-02",
   "https://gcontest.co.kr/front/m/comp/view/37890": "2026-11-03",
   "https://www.linkedin.com/posts/bhargavihr_paypal-ai-hackathon-2026-build-whats-next-activity-7518891852075524096-ZerK": "2026-11-03",
   "https://www.code-c.kr/newsroom/1489": "2026-11-03",
@@ -3239,6 +3231,7 @@
   "https://www.wevity.com/index_university.php?c=find&s=_university&gbn=view&gp=2&ix=110855": "2026-12-14",
   "https://lightone.kr/regional-sme-shortform-video-contest-2026": "2026-12-16",
   "https://yoill.com/chungcheong-sw-centered-universities-ai-ideas-2026": "2026-12-16",
-  "https://lightone.kr/kvic-startup-ai-video-contest-2026": "2026-12-17"
+  "https://lightone.kr/kvic-startup-ai-video-contest-2026": "2026-12-17",
+  "https://aifilmcontests.com/topics/ai-film-contests-closing-december-2026": "2026-12-18"
  }
 }
