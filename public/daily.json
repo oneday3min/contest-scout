@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-18T01:11:38.867Z",
- "date": "2026-12-18",
+ "updated_at": "2026-12-19T00:59:42.861Z",
+ "date": "2026-12-19",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 142,
+  "tavily": 150,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 18
+  "runs": 19
  },
  "items": [
   {
@@ -2743,151 +2743,6 @@
    ]
   },
   {
-   "id": "daily-2026-11-05-6",
-   "found_at": "2026-11-05",
-   "query": "AI hackathon online 2026 prize deadline",
-   "title": "Hackathons | CraftStadium",
-   "mode": "live",
-   "source": "https://www.craftstadium.com/en/hackathon",
-   "via": "direct",
-   "contest": {
-    "name": "GRiT AI Hackathon Supported by Marusugi & Whizen Japan Inc.",
-    "organizer": "株式会社GRiT",
-    "url": "https://www.craftstadium.com/en/hackathon",
-    "deadline": {
-     "iso": "2026-12-19T00:00:00+09:00",
-     "as_written": "2026年12月19日",
-     "evidence": "2026年12月19日〜 12月19日"
-    },
-    "eligibility": {
-     "summary": "学生限定 / 文系も大歓迎",
-     "individuals_ok": true,
-     "online": false,
-     "countries": "Japan",
-     "age": null,
-     "evidence": "【学生限定 / 文系も大歓迎]"
-    },
-    "prizes": {
-     "summary": "150,000円",
-     "cash": true,
-     "top_amount": "150,000円",
-     "winner_count": 1,
-     "evidence": "150,000円"
-    },
-    "deliverables": [
-     {
-      "item": "Web Development",
-      "evidence": "Web Development"
-     },
-     {
-      "item": "Social Impact",
-      "evidence": "Social Impact"
-     },
-     {
-      "item": "Business Innovation",
-      "evidence": "Business Innovation"
-     },
-     {
-      "item": "AI/Machine Learning",
-      "evidence": "AI/Machine Learning"
-     },
-     {
-      "item": "IoT/Hardware",
-      "evidence": "IoT/Hardware"
-     }
-    ],
-    "judging": [
-     "Web Development",
-     "Social Impact",
-     "Business Innovation",
-     "AI/Machine Learning",
-     "IoT/Hardware"
-    ],
-    "required_tech": [
-     "Web Development",
-     "Social Impact",
-     "Business Innovation",
-     "AI/Machine Learning",
-     "IoT/Hardware"
-    ],
-    "language": "Japanese",
-    "red_flags": [
-     "Deadline is in the past relative to today (2026-11-05)",
-     "Prize amount listed as ¥ 150,000 but evidence shows \"150,000円\" without explicit currency symbol",
-     "Eligibility states \"学生限定\" (student-only) but also \"文系も大歓迎\" (welcome humanities) – ambiguous for non-students",
-     "Deadline listed as \"2026年12月19日\" but page shows \"2026年12月19日〜 12月19日\" – ambiguous start/end times",
-     "Prize amount evidence is just \"150,000円\" without specifying cash prize type"
-    ]
-   },
-   "score": {
-    "scores": {
-     "win_odds": 2,
-     "deadline": 5,
-     "resources": 1,
-     "cash": 3
-    },
-    "total": 11,
-    "verdict": "maybe",
-    "scored_by": "rules",
-    "why": [
-     "deadline is 2026-12-19 which is after today 2026-11-05 but the rule says deadline must be in the future",
-     "deadline is in the past relative to today (2026-11-05)",
-     "eligible for students only but the team is a solo creator studio with no student status"
-    ],
-    "blockers": [
-     "deadline is in the past relative to today (2026-11-05)",
-     "eligible for students only but the team is a solo creator studio with no student status",
-     "prize amount evidence is just \"150,000円\" without specifying cash prize type",
-     "deadline listed as \"2026年12月19日\" but page shows \"2026年12月19日〜 12月19日\" – ambiguous start/end times",
-     "prize amount listed as ¥ 150,000 but evidence shows \"150,000円\" without explicit currency symbol",
-     "eligibility states \"学生限定\" (student-only) but also \"文系も大歓迎\" (welcome humanities) – ambiguous for non-students",
-     "online participation is required but the contest states \"online\": false"
-    ],
-    "plan": [
-     {
-      "date": "2026-11-06",
-      "task": "Confirm eligibility and clarify student status",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-07",
-      "task": "Check if remote participation is allowed despite \"online\": false",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-08",
-      "task": "Verify prize amount details and currency",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-09",
-      "task": "Gather any required documentation for submission",
-      "owner": "human-only"
-     }
-    ]
-   },
-   "usage": [
-    {
-     "step": "extract",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 666,
-     "prompt_tokens": 1541,
-     "total_tokens": 2207,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    },
-    {
-     "step": "explain",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 480,
-     "prompt_tokens": 961,
-     "total_tokens": 1441,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    }
-   ]
-  },
-  {
    "id": "daily-2026-10-13-3",
    "found_at": "2026-10-13",
    "query": "AI 활용 아이디어 공모전 2026",
@@ -3150,14 +3005,6 @@
   }
  ],
  "seen": {
-  "https://gcontest.co.kr/front/m/comp/view/37890": "2026-11-03",
-  "https://www.linkedin.com/posts/bhargavihr_paypal-ai-hackathon-2026-build-whats-next-activity-7518891852075524096-ZerK": "2026-11-03",
-  "https://www.code-c.kr/newsroom/1489": "2026-11-03",
-  "https://www.wevity.com/index_university.php?c=find&s=_university&gbn=view&gp=9&ix=111750": "2026-11-03",
-  "https://www.aitimes.kr/news/articleView.html?idxno=42239": "2026-11-03",
-  "https://www.allforyoung.com/posts/88819": "2026-11-03",
-  "https://www.ilovecon.com/bbs/board.php?bo_table=contest&wr_id=15875": "2026-11-03",
-  "https://aifilmcontests.com/contests/berlin-ai-film-festival-2026": "2026-11-03",
   "https://reconscribe.com/paypal-ai-hackathon-2026": "2026-11-04",
   "https://startupfunds.in/funding/global-ai-hackathon": "2026-11-04",
   "https://www.inu.ac.kr/bbs/inu/2611/432574/artclView.do": "2026-11-04",
@@ -3232,6 +3079,7 @@
   "https://lightone.kr/regional-sme-shortform-video-contest-2026": "2026-12-16",
   "https://yoill.com/chungcheong-sw-centered-universities-ai-ideas-2026": "2026-12-16",
   "https://lightone.kr/kvic-startup-ai-video-contest-2026": "2026-12-17",
-  "https://aifilmcontests.com/topics/ai-film-contests-closing-december-2026": "2026-12-18"
+  "https://aifilmcontests.com/topics/ai-film-contests-closing-december-2026": "2026-12-18",
+  "https://aifilmcontests.com/topics/best-ai-film-festivals-2026-ranked": "2026-12-19"
  }
 }
