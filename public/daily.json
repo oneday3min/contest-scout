@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-19T00:59:42.861Z",
- "date": "2026-12-19",
+ "updated_at": "2026-12-20T00:24:16.552Z",
+ "date": "2026-12-20",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 150,
+  "tavily": 158,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 19
+  "runs": 20
  },
  "items": [
   {
@@ -3005,14 +3005,6 @@
   }
  ],
  "seen": {
-  "https://reconscribe.com/paypal-ai-hackathon-2026": "2026-11-04",
-  "https://startupfunds.in/funding/global-ai-hackathon": "2026-11-04",
-  "https://www.inu.ac.kr/bbs/inu/2611/432574/artclView.do": "2026-11-04",
-  "https://filmfreeway.com/AIFilmFestivalAfrica": "2026-11-04",
-  "https://digitaloriginal.app/article-digital-artist-open-calls": "2026-11-04",
-  "https://www.tccp.org/generate2026": "2026-11-04",
-  "https://app.pixverse.ai/challenge/pixlight": "2026-11-04",
-  "https://aicainternational.news/agora/2026/10/4/results-incentive-prize-for-art-critics-2026": "2026-11-04",
   "https://thinkyou.co.kr/contest/67507": "2026-11-05",
   "https://www.filmfestivals.com/festival/ia_en_corto_film_fest_ai_short_film_festival": "2026-11-05",
   "https://www.startupgrantsindia.com/paypal-ai-hackathon-2026": "2026-11-05",
@@ -3080,6 +3072,7 @@
   "https://yoill.com/chungcheong-sw-centered-universities-ai-ideas-2026": "2026-12-16",
   "https://lightone.kr/kvic-startup-ai-video-contest-2026": "2026-12-17",
   "https://aifilmcontests.com/topics/ai-film-contests-closing-december-2026": "2026-12-18",
-  "https://aifilmcontests.com/topics/best-ai-film-festivals-2026-ranked": "2026-12-19"
+  "https://aifilmcontests.com/topics/best-ai-film-festivals-2026-ranked": "2026-12-19",
+  "https://aifilmcontests.com/topics/best-ai-film-festivals-for-sora-users": "2026-12-20"
  }
 }
