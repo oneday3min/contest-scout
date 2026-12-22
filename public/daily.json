@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-21T00:53:26.944Z",
- "date": "2026-12-21",
+ "updated_at": "2026-12-22T02:59:04.107Z",
+ "date": "2026-12-22",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 166,
+  "tavily": 174,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 21
+  "runs": 22
  },
  "items": [
   {
@@ -3005,14 +3005,6 @@
   }
  ],
  "seen": {
-  "https://hollywood.ai/awards/calendar": "2026-11-06",
-  "https://www.halla.ac.kr/bbs/kr/62/210178/artclView.do": "2026-11-06",
-  "https://m.blog.naver.com/PostView.naver?blogId=ppspr&logNo=224439199284": "2026-11-06",
-  "https://www.threads.com/@suto.co.kr/post/Dea2tsKCX3d/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%A7%8C-%EC%9E%88%EC%9C%BC%EB%A9%B4-%EB%88%84%EA%B5%AC%EB%82%98-%EB%82%BC-%EC%88%98-%EC%9E%88%EB%8A%94-%EA%B3%B5%EB%AA%A8%EC%A0%84-%EC%95%8C%EA%B3%A0-%EA%B3%84%EC%84%B8%EC%9A%94-%EC%82%B0%EC%97%85%ED%86%B5%EC%83%81%EB%B6%80%EA%B0%80-ai-%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%86%94%EB%A3%A8%EC%85%98-%EC%B1%8C%EB%A6%B0%EC%A7%80%EB%A5%BC-%EC%97%B4%EC%97%88%EC%96%B4%EC%9A%94-%EB%B6%84%EC%95%BC%EB%8A%94-%EA%B8%B0%ED%9A%8D%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%9D%BC-%EA%B8%B0%ED%9A%8D%EC%95%88%EB%A7%8C-%EC%A0%9C%EC%B6%9C%ED%95%98": "2026-11-06",
-  "https://blog.naver.com/pobain/224459091477?fromRss=true&trackingCode=rss": "2026-11-06",
-  "https://bce.pusan.ac.kr/bbs/bce/220/1471294/artclView.do?layout=unknown": "2026-11-06",
-  "https://graphiccompetitions.com/multiple-disciplines/2026-ai-creativity-awards": "2026-11-06",
-  "https://filmmakers.festhome.com/blog-article/38022": "2026-11-06",
   "https://www.wevity.com/index_university.php?c=find&s=_university&cidx=19&gbn=view&gp=2&ix=111264": "2026-11-07",
   "https://gg.newdaily.co.kr/site/data/html/2026/10/19/2026101900129.html": "2026-11-07",
   "https://www.jungle.co.kr/contest/209787": "2026-11-07",
@@ -3066,6 +3058,7 @@
   "https://aifilmcontests.com/topics/ai-film-contests-closing-december-2026": "2026-12-18",
   "https://aifilmcontests.com/topics/best-ai-film-festivals-2026-ranked": "2026-12-19",
   "https://aifilmcontests.com/topics/best-ai-film-festivals-for-sora-users": "2026-12-20",
-  "https://aifilmcontests.com/topics/online-ai-film-contests-2026": "2026-12-21"
+  "https://aifilmcontests.com/topics/online-ai-film-contests-2026": "2026-12-21",
+  "https://aifilmcontests.com/topics/ai-film-contests-closing-october-2026": "2026-12-22"
  }
 }
