@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-22T02:59:04.107Z",
- "date": "2026-12-22",
+ "updated_at": "2026-12-23T01:56:18.485Z",
+ "date": "2026-12-23",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 174,
+  "tavily": 182,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 22
+  "runs": 23
  },
  "items": [
   {
@@ -3005,14 +3005,6 @@
   }
  ],
  "seen": {
-  "https://www.wevity.com/index_university.php?c=find&s=_university&cidx=19&gbn=view&gp=2&ix=111264": "2026-11-07",
-  "https://gg.newdaily.co.kr/site/data/html/2026/10/19/2026101900129.html": "2026-11-07",
-  "https://www.jungle.co.kr/contest/209787": "2026-11-07",
-  "https://m.blog.naver.com/ppspr/224439199284": "2026-11-07",
-  "https://bce.pusan.ac.kr/bbs/bce/220/1471294/artclView.do": "2026-11-07",
-  "https://ai.ncsa.illinois.edu/illinois-students-invited-to-form-teams-and-build-ai-solutions-on-a-global-stage": "2026-11-07",
-  "https://blog.naver.com/mskee/224450878962": "2026-11-07",
-  "https://gcontest.co.kr/front/m/comp/view/38212?active=C001": "2026-11-07",
   "https://reconscribe.com/hackathons": "2026-11-08",
   "https://thinkcontest.com/thinkgood/common/filedown.do?file_key=4943178C84D34E42A53999E13B654710": "2026-11-09",
   "https://www.startupgrantsindia.com/competitions/paypal-ai-hackathon-2026-2": "2026-11-10",
@@ -3059,6 +3051,7 @@
   "https://aifilmcontests.com/topics/best-ai-film-festivals-2026-ranked": "2026-12-19",
   "https://aifilmcontests.com/topics/best-ai-film-festivals-for-sora-users": "2026-12-20",
   "https://aifilmcontests.com/topics/online-ai-film-contests-2026": "2026-12-21",
-  "https://aifilmcontests.com/topics/ai-film-contests-closing-october-2026": "2026-12-22"
+  "https://aifilmcontests.com/topics/ai-film-contests-closing-october-2026": "2026-12-22",
+  "https://aifilmcontests.com/topics/ai-feature-film-festivals-2026": "2026-12-23"
  }
 }
