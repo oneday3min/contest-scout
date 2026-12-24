@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-23T01:56:18.485Z",
- "date": "2026-12-23",
+ "updated_at": "2026-12-24T02:11:32.046Z",
+ "date": "2026-12-24",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 182,
+  "tavily": 190,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 23
+  "runs": 24
  },
  "items": [
   {
@@ -3005,7 +3005,6 @@
   }
  ],
  "seen": {
-  "https://reconscribe.com/hackathons": "2026-11-08",
   "https://thinkcontest.com/thinkgood/common/filedown.do?file_key=4943178C84D34E42A53999E13B654710": "2026-11-09",
   "https://www.startupgrantsindia.com/competitions/paypal-ai-hackathon-2026-2": "2026-11-10",
   "https://www.semyung.ac.kr/cop/bbs/BBSMSTR_000000001307/selectBoardArticle.do?nttId=487171&pageIndex=1&mno=sitemap_12&searchCnd=&searchWrd=": "2026-11-11",
@@ -3052,6 +3051,7 @@
   "https://aifilmcontests.com/topics/best-ai-film-festivals-for-sora-users": "2026-12-20",
   "https://aifilmcontests.com/topics/online-ai-film-contests-2026": "2026-12-21",
   "https://aifilmcontests.com/topics/ai-film-contests-closing-october-2026": "2026-12-22",
-  "https://aifilmcontests.com/topics/ai-feature-film-festivals-2026": "2026-12-23"
+  "https://aifilmcontests.com/topics/ai-feature-film-festivals-2026": "2026-12-23",
+  "https://aifilmcontests.com/topics/ai-short-drama-and-series-contests-2026": "2026-12-24"
  }
 }
