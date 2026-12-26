@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-25T02:06:40.748Z",
- "date": "2026-12-25",
+ "updated_at": "2026-12-26T02:00:15.569Z",
+ "date": "2026-12-26",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 198,
+  "tavily": 206,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 25
+  "runs": 26
  },
  "items": [
   {
@@ -3005,7 +3005,6 @@
   }
  ],
  "seen": {
-  "https://www.startupgrantsindia.com/competitions/paypal-ai-hackathon-2026-2": "2026-11-10",
   "https://www.semyung.ac.kr/cop/bbs/BBSMSTR_000000001307/selectBoardArticle.do?nttId=487171&pageIndex=1&mno=sitemap_12&searchCnd=&searchWrd=": "2026-11-11",
   "https://paypalaihackathon.devpost.com/rules": "2026-11-12",
   "https://www.semyung.ac.kr/cop/bbs/BBSMSTR_000000001521/selectBoardArticle.do?nttId=487742": "2026-11-13",
@@ -3052,6 +3051,7 @@
   "https://aifilmcontests.com/topics/ai-film-contests-closing-october-2026": "2026-12-22",
   "https://aifilmcontests.com/topics/ai-feature-film-festivals-2026": "2026-12-23",
   "https://aifilmcontests.com/topics/ai-short-drama-and-series-contests-2026": "2026-12-24",
-  "https://campung.com/posts/26409/vivid-re-play-6%EA%B0%9C-ip%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-ai-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84": "2026-12-25"
+  "https://campung.com/posts/26409/vivid-re-play-6%EA%B0%9C-ip%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-ai-%EC%98%81%EC%83%81-%EA%B3%B5%EB%AA%A8%EC%A0%84": "2026-12-25",
+  "https://1mancompany.tistory.com/6906": "2026-12-26"
  }
 }
