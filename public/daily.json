@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-29T04:06:40.946Z",
- "date": "2026-12-29",
+ "updated_at": "2026-12-30T02:23:17.700Z",
+ "date": "2026-12-30",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 230,
+  "tavily": 238,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 29
+  "runs": 30
  },
  "items": [
   {
@@ -3005,7 +3005,6 @@
   }
  ],
  "seen": {
-  "https://www.jwu.ac.kr/boards/notice/765": "2026-11-14",
   "http://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=1&gbn=viewok&gp=1&ix=110855": "2026-11-15",
   "https://www.code-c.kr/newsroom/1582": "2026-11-16",
   "https://www.screenweaver.ai/unreal-ai-film-festival-turin": "2026-11-17",
@@ -3051,6 +3050,7 @@
   "https://1mancompany.tistory.com/6906": "2026-12-26",
   "https://aifilmcontests.com/topics/free-ai-film-contests-2026": "2026-12-27",
   "https://www.us-knews.com/news/articleViewAmp.html?idxno=4529": "2026-12-28",
-  "https://aifilmcontests.com/topics/experimental-ai-film-contests-2026": "2026-12-29"
+  "https://aifilmcontests.com/topics/experimental-ai-film-contests-2026": "2026-12-29",
+  "https://1mancompany.tistory.com/6946": "2026-12-30"
  }
 }
