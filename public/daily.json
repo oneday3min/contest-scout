@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-30T02:23:17.700Z",
- "date": "2026-12-30",
+ "updated_at": "2026-12-31T02:06:51.426Z",
+ "date": "2026-12-31",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2026-12",
-  "tavily": 238,
+  "tavily": 246,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 30
+  "runs": 31
  },
  "items": [
   {
@@ -1025,130 +1025,6 @@
      "completion_tokens": 481,
      "prompt_tokens": 1089,
      "total_tokens": 1570,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    }
-   ]
-  },
-  {
-   "id": "daily-2026-10-17-8",
-   "found_at": "2026-10-17",
-   "query": "AI short film competition 2026 deadline",
-   "title": "JIFF | Jaipur International Film Festival - Submit Film in JIFF Jaipur",
-   "mode": "live",
-   "source": "https://jiffindia.org/entryform.html",
-   "via": "direct",
-   "contest": {
-    "name": "Jaipur International Film Festival",
-    "organizer": "JIFF",
-    "url": "https://jiffindia.org/entryform.html",
-    "deadline": {
-     "iso": "2026-12-30T23:59:59+05:30",
-     "as_written": "30 December, 2013",
-     "evidence": "Submission deadline: 30 December, 2013"
-    },
-    "eligibility": {
-     "summary": "Shorts produced between January 2024 and December 2026; Feature-length films produced between January 2025 and December 2026; post-production films accepted; all formats, genres, durations from all continents accepted.",
-     "individuals_ok": true,
-     "online": true,
-     "countries": "all continents",
-     "age": null,
-     "evidence": "Films eligible for submission must be: Shorts (under 45 minutes): Produced between January 2024 and December 2026. Feature-length films (over 45 minutes): Produced between January 2025 and December 2026. Films in post-production are also accepted. ALL FORMATS, ALL GENRES, ALL DURATIONS ARE ACCEPTED FROM ALL CONTINENTS"
-    },
-    "prizes": {
-     "summary": "Up to 5000000 (80000$) prize money depending on government support; awards for various categories including AI, OTT, and Oscar-qualifying films.",
-     "cash": true,
-     "top_amount": "5000000 (80000$)",
-     "winner_count": null,
-     "evidence": "Prize Money*: Up to 5000000 (80000$) (*Depends on Govt. Support)"
-    },
-    "deliverables": [
-     {
-      "item": "Online screener link with password",
-      "evidence": "Include an online screener link with a password and all required details as per the form."
-     },
-     {
-      "item": "Completed entry form (signed and scanned)",
-      "evidence": "Fill out the entry form (sign the last page, scan/take a photo, and attach it to your email)."
-     },
-     {
-      "item": "Proof of submission fee payment",
-      "evidence": "Send the deposit/transfer proof (including transfer date, location, account name, and bank name) for verification to jiffsubmission@gmail.com."
-     }
-    ],
-    "judging": [
-     "international jury members (World cinema leaders)"
-    ],
-    "required_tech": [
-     "Mozilla browser (optimized for Mozilla)",
-     "FilmDais submission platform (Indian Rupees only)",
-     "YouTube, Vimeo, WeTransfer, Google Drive links for screener"
-    ],
-    "language": "English",
-    "red_flags": [
-     "Submission deadline listed as 30 December, 2013 (past date, likely outdated)",
-     "Prize money depends on government support (uncertain)",
-     "Multiple conflicting deadline references (e.g., 2013 vs. 2027 festival dates)",
-     "Prize amounts listed in both INR and USD without clear conversion",
-     "Eligibility mentions 'released film between September 2012 and November 2013' which is outdated"
-    ]
-   },
-   "score": {
-    "scores": {
-     "win_odds": 1,
-     "deadline": 5,
-     "resources": 3,
-     "cash": 3
-    },
-    "total": 12,
-    "verdict": "maybe",
-    "scored_by": "rules",
-    "why": [
-     "2026-12-30 마감일이 2026-10-17 현재 66일 남음, 아직 충분한 준비 기간",
-     "총 점수 12점 중 5점이 'maybe' verdict, 리소스 3점, 현금 3점, 승리 확률 1점 확보",
-     "팀 역량(글쓰기, AI 이미지, 영상, 한국어+기초 영어, 빠른 처리)과 대회 요구사항(온라인 스크리너, 양식, 결제증명)이 부합",
-     "대회는 온라인 제출을 허용하고, 모든 포맷·장르·국적 지원 가능, 개인은 지원 가능",
-     "결제증명과 스크리너 링크 제출만으로 요구사항 충족 가능, 하드웨어·해외 여행 필요 없음"
-    ],
-    "blockers": [
-     "결제증명 제출은 human-only 필요",
-     "최종 양식 서명·스캔은 human-only 필요",
-     "스캔·업로드 작업은 human-only 필요"
-    ],
-    "plan": [
-     {
-      "date": "2026-10-20",
-      "task": "온라인 스크리너 링크 생성 및 비밀번호 설정",
-      "owner": "team"
-     },
-     {
-      "date": "2026-10-22",
-      "task": "참가 신청 양식 작성 및 서명",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-10-24",
-      "task": "결제증명 준비 및 이메일 전송",
-      "owner": "human-only"
-     }
-    ]
-   },
-   "usage": [
-    {
-     "step": "extract",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 782,
-     "prompt_tokens": 3397,
-     "total_tokens": 4179,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    },
-    {
-     "step": "explain",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 404,
-     "prompt_tokens": 1077,
-     "total_tokens": 1481,
      "completion_tokens_details": null,
      "prompt_tokens_details": null
     }
@@ -3005,7 +2881,6 @@
   }
  ],
  "seen": {
-  "http://www.wevity.com/index_university.php?c=find&s=_university&gub=1&cidx=1&gbn=viewok&gp=1&ix=110855": "2026-11-15",
   "https://www.code-c.kr/newsroom/1582": "2026-11-16",
   "https://www.screenweaver.ai/unreal-ai-film-festival-turin": "2026-11-17",
   "https://www.cobrand.co.kr/index.php?c=find&s=_university&gbn=view&gp=1&ix=112153": "2026-11-18",
@@ -3051,6 +2926,7 @@
   "https://aifilmcontests.com/topics/free-ai-film-contests-2026": "2026-12-27",
   "https://www.us-knews.com/news/articleViewAmp.html?idxno=4529": "2026-12-28",
   "https://aifilmcontests.com/topics/experimental-ai-film-contests-2026": "2026-12-29",
-  "https://1mancompany.tistory.com/6946": "2026-12-30"
+  "https://1mancompany.tistory.com/6946": "2026-12-30",
+  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612020034": "2026-12-31"
  }
 }
