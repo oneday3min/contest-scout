@@ -1,141 +1,16 @@
 {
- "updated_at": "2026-12-31T02:06:51.426Z",
- "date": "2026-12-31",
+ "updated_at": "2027-01-01T02:23:09.707Z",
+ "date": "2027-01-01",
  "analyzed": 0,
  "failed": 1,
  "usage": {
-  "month": "2026-12",
-  "tavily": 246,
+  "month": "2027-01",
+  "tavily": 7,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 31
+  "runs": 1
  },
  "items": [
-  {
-   "id": "daily-2026-11-07-7",
-   "found_at": "2026-11-07",
-   "query": "AI 이미지 그림 공모전 2026",
-   "title": "해운대 풍경 : 네이버 블로그",
-   "mode": "live",
-   "source": "https://blog.naver.com/mskee/224450878962",
-   "via": "tavily-extract",
-   "contest": {
-    "name": "2026 대한민국 AI 창조공모대전",
-    "organizer": "대한민국 정부",
-    "url": "https://blog.naver.com/mskee/224450878962",
-    "deadline": {
-     "iso": "2026-12-31T23:59:59+09:00",
-     "as_written": "2026년 12월 31일까지",
-     "evidence": "공모전 기간: 2026년 12월 31일까지"
-    },
-    "eligibility": {
-     "summary": "전 국민 누구나 참여 가능",
-     "individuals_ok": true,
-     "online": true,
-     "countries": "한국",
-     "age": "전 연령",
-     "evidence": "공모대상은 전 국민(개인·단체·학교·기업·기관 등)이며, 온라인으로 작품을 제출합니다."
-    },
-    "prizes": {
-     "summary": "총상금 1,000만 원 이상, 시상식 및 해외 전시 기회",
-     "cash": true,
-     "top_amount": "1,000만 원",
-     "winner_count": 1,
-     "evidence": "최우수상 1명에게 1,000만 원을 수여합니다."
-    },
-    "deliverables": [
-     {
-      "item": "AI 이미지 또는 영상 작품",
-      "evidence": "공모 분야: AI 이미지·영상"
-     },
-     {
-      "item": "작품 설명서 및 사용 내역",
-      "evidence": "작품 설명서와 사용 내역을 제출해야 합니다."
-     }
-    ],
-    "judging": [
-     "전문가 심사",
-     "공공성·창의성·기술성 평가"
-    ],
-    "required_tech": [
-     "AI 이미지 생성",
-     "AI 영상 생성"
-    ],
-    "language": "Korean",
-    "red_flags": [
-     "악성코드 포함 파일",
-     "이용 제한 문구",
-     "스팸·도배 방지 조치"
-    ]
-   },
-   "score": {
-    "scores": {
-     "win_odds": 3,
-     "deadline": 5,
-     "resources": 4,
-     "cash": 5
-    },
-    "total": 17,
-    "verdict": "go",
-    "scored_by": "rules",
-    "why": [
-     "2026-12-31까지 제출 가능하므로 2026-11-07 현재 55일 남음.",
-     "총점 17점(승리 가능성 3점, 마감 5점, 자원 4점, 현금 5점)을 획득했음.",
-     "한 사람 스튜디오이지만 AI 이미지·영상 제작 역량과 한국어·기본 영어 능력이 있어 요구 기술에 부합함."
-    ],
-    "blockers": [
-     "악성코드 포함 파일, 이용 제한 문구, 스팸·도배 방지 조치 등 보안·이용 제한 요건을 확인해야 함.",
-     "수상작 제출을 위한 작품 설명서·사용 내역 준비가 필요함."
-    ],
-    "plan": [
-     {
-      "date": "2026-11-08",
-      "task": "공모전 공식 페이지에서 신청서 양식 다운로드 및 기본 정보 입력",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-10",
-      "task": "AI 이미지·영상 작품 초안 제작 (시각·내용 기획)",
-      "owner": "team"
-     },
-     {
-      "date": "2026-11-15",
-      "task": "작품 설명서 및 사용 내역 작성",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-20",
-      "task": "작품 검수 및 악성코드·이용 제한 체크",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-25",
-      "task": "최종 파일 압축·업로드 및 제출 버튼 클릭",
-      "owner": "human-only"
-     }
-    ]
-   },
-   "usage": [
-    {
-     "step": "extract",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 512,
-     "prompt_tokens": 3063,
-     "total_tokens": 3575,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    },
-    {
-     "step": "explain",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 442,
-     "prompt_tokens": 807,
-     "total_tokens": 1249,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    }
-   ]
-  },
   {
    "id": "daily-2026-10-22-5",
    "found_at": "2026-10-22",
@@ -1633,142 +1508,6 @@
    ]
   },
   {
-   "id": "daily-2026-11-03-8",
-   "found_at": "2026-11-03",
-   "query": "AI short film competition 2026 deadline",
-   "title": "Berlin AI Film Festival (2nd Edition)",
-   "mode": "live",
-   "source": "https://aifilmcontests.com/contests/berlin-ai-film-festival-2026",
-   "via": "direct",
-   "contest": {
-    "name": "Berlin AI Film Festival (2nd Edition)",
-    "organizer": "AI Film Contests",
-    "url": "https://aifilmcontests.com/contests/berlin-ai-film-festival-2026",
-    "deadline": {
-     "iso": "2026-12-31T23:59:59+00:00",
-     "as_written": "December 31, 2026",
-     "evidence": "Submission deadline\n58 days left\nDecember 31, 2026"
-    },
-    "eligibility": {
-     "summary": "Open internationally; FilmFreeway submissions",
-     "individuals_ok": true,
-     "online": true,
-     "countries": "any",
-     "age": null,
-     "evidence": "Who can enter\nOpen internationally; FilmFreeway submissions"
-    },
-    "prizes": {
-     "summary": "TBA",
-     "cash": false,
-     "top_amount": null,
-     "winner_count": null,
-     "evidence": "Prize\nTBA"
-    },
-    "deliverables": [
-     {
-      "item": "Short Film",
-      "evidence": "Categories Short Film, Feature, Experimental, Animation, Documentary"
-     },
-     {
-      "item": "Feature",
-      "evidence": "Categories Short Film, Feature, Experimental, Animation, Documentary"
-     },
-     {
-      "item": "Experimental",
-      "evidence": "Categories Short Film, Feature, Experimental, Animation, Documentary"
-     },
-     {
-      "item": "Animation",
-      "evidence": "Categories Short Film, Feature, Experimental, Animation, Documentary"
-     },
-     {
-      "item": "Documentary",
-      "evidence": "Categories Short Film, Feature, Experimental, Animation, Documentary"
-     }
-    ],
-    "judging": [
-     "Categories include AI Short Film, AI Feature, AI Documentary, AI Animation, AI Experimental"
-    ],
-    "required_tech": [
-     "Any AI tools — either 100% AI-generated or meaningful AI integration"
-    ],
-    "language": "English",
-    "red_flags": [
-     "Prize information not provided (TBA)",
-     "Entry fee varies by deadline tier ($10–$40)",
-     "Deadline listed as \"58 days left\" without explicit time zone"
-    ]
-   },
-   "score": {
-    "scores": {
-     "win_odds": 1,
-     "deadline": 5,
-     "resources": 5,
-     "cash": 1
-    },
-    "total": 12,
-    "verdict": "maybe",
-    "scored_by": "rules",
-    "why": [
-     "2026-11-03 기준 58일 남음, 2026-12-31까지 10시간 인력 한정",
-     "수상작은 'TBA'라 현금 보상 불확실, 10~40달러 입금비용 발생",
-     "수상작은 영어 제출이지만 한국어 제작 가능, 현지화 비용 낮음"
-    ],
-    "blockers": [
-     "입금비용 및 현지화 비용 발생 가능성",
-     "수상작은 영어 제출이지만 한국어 제작 가능하나 현지화 필요 여부 미확인",
-     "입금비용 및 현지화 비용 발생 가능성"
-    ],
-    "plan": [
-     {
-      "date": "2026-11-04",
-      "task": "참가 신청서 영문 초안 작성",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-05",
-      "task": "AI 기반 영상 제작 및 편집",
-      "owner": "team"
-     },
-     {
-      "date": "2026-11-06",
-      "task": "영상 검수 및 영어 자막 추가",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-07",
-      "task": "입금비용 확인 및 결제",
-      "owner": "human-only"
-     },
-     {
-      "date": "2026-11-08",
-      "task": "최종 파일 업로드 및 제출 완료",
-      "owner": "human-only"
-     }
-    ]
-   },
-   "usage": [
-    {
-     "step": "extract",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 528,
-     "prompt_tokens": 1404,
-     "total_tokens": 1932,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    },
-    {
-     "step": "explain",
-     "model": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
-     "completion_tokens": 393,
-     "prompt_tokens": 823,
-     "total_tokens": 1216,
-     "completion_tokens_details": null,
-     "prompt_tokens_details": null
-    }
-   ]
-  },
-  {
    "id": "daily-2026-10-20-8",
    "found_at": "2026-10-20",
    "query": "AI short film competition 2026 deadline",
@@ -2881,7 +2620,6 @@
   }
  ],
  "seen": {
-  "https://www.code-c.kr/newsroom/1582": "2026-11-16",
   "https://www.screenweaver.ai/unreal-ai-film-festival-turin": "2026-11-17",
   "https://www.cobrand.co.kr/index.php?c=find&s=_university&gbn=view&gp=1&ix=112153": "2026-11-18",
   "https://www.jungle.co.kr/contest/209803": "2026-11-19",
@@ -2927,6 +2665,7 @@
   "https://www.us-knews.com/news/articleViewAmp.html?idxno=4529": "2026-12-28",
   "https://aifilmcontests.com/topics/experimental-ai-film-contests-2026": "2026-12-29",
   "https://1mancompany.tistory.com/6946": "2026-12-30",
-  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612020034": "2026-12-31"
+  "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612020034": "2026-12-31",
+  "https://aifilmcontests.com/topics/cascade-greenlight-competition-2026": "2027-01-01"
  }
 }
