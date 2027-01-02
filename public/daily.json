@@ -1,14 +1,14 @@
 {
- "updated_at": "2027-01-01T02:23:09.707Z",
- "date": "2027-01-01",
+ "updated_at": "2027-01-02T02:23:44.547Z",
+ "date": "2027-01-02",
  "analyzed": 0,
  "failed": 1,
  "usage": {
   "month": "2027-01",
-  "tavily": 7,
+  "tavily": 14,
   "ai_tokens": 0,
   "analyses": 0,
-  "runs": 1
+  "runs": 2
  },
  "items": [
   {
@@ -2620,7 +2620,6 @@
   }
  ],
  "seen": {
-  "https://www.screenweaver.ai/unreal-ai-film-festival-turin": "2026-11-17",
   "https://www.cobrand.co.kr/index.php?c=find&s=_university&gbn=view&gp=1&ix=112153": "2026-11-18",
   "https://www.jungle.co.kr/contest/209803": "2026-11-19",
   "https://www.allforyoung.com/posts/90080": "2026-11-20",
@@ -2666,6 +2665,7 @@
   "https://aifilmcontests.com/topics/experimental-ai-film-contests-2026": "2026-12-29",
   "https://1mancompany.tistory.com/6946": "2026-12-30",
   "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612020034": "2026-12-31",
-  "https://aifilmcontests.com/topics/cascade-greenlight-competition-2026": "2027-01-01"
+  "https://aifilmcontests.com/topics/cascade-greenlight-competition-2026": "2027-01-01",
+  "https://sloptvnews.com/az8-kling-christmas-short-film-challenge-how-to-enter": "2027-01-02"
  }
 }
